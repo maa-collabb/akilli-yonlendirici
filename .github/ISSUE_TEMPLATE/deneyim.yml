@@ -1,0 +1,45 @@
+name: Deneyim bildirimi / Feedback
+description: Becerinin nasıl çalıştığını paylaşın
+title: "[Deneyim] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bu form herkese açıktır. Parola, anahtar, kişisel bilgi, özel kod veya dosya yolu yazmayın.
+  - type: dropdown
+    id: sonuc
+    attributes:
+      label: Sonuç
+      options:
+        - Doğru beceriyi seçti
+        - Yanlış beceriyi seçti
+        - Hiç devreye girmedi
+        - Gereksiz beceri veya ajan kullandı
+        - Güvenlik onayı eksik veya fazlaydı
+        - Diğer
+    validations:
+      required: true
+  - type: input
+    id: istek
+    attributes:
+      label: İstek türü
+      placeholder: "Örnek: hata düzeltme, sunum hazırlama"
+    validations:
+      required: true
+  - type: textarea
+    id: olan
+    attributes:
+      label: Ne oldu, ne bekliyordunuz?
+    validations:
+      required: true
+  - type: textarea
+    id: oneri
+    attributes:
+      label: Öneriniz
+  - type: checkboxes
+    id: gizlilik
+    attributes:
+      label: Gizlilik
+      options:
+        - label: Kişisel veya gizli bilgi eklemedim.
+          required: true
